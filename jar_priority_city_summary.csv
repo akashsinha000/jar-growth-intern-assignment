@@ -1,0 +1,12 @@
+State,City,order_count,total_sales,total_profit,average_profit_per_order
+Gujarat,Ahmedabad,17,14230,-880,-51.76470588235294
+Gujarat,Surat,10,6828,1345,134.5
+Madhya Pradesh,Indore,76,79069,4159,54.723684210526315
+Madhya Pradesh,Bhopal,22,23583,871,39.59090909090909
+Madhya Pradesh,Delhi,3,2488,521,173.66666666666666
+Maharashtra,Mumbai,68,61867,1637,24.073529411764707
+Maharashtra,Pune,22,33481,4539,206.3181818181818
+Punjab,Chandigarh,16,12279,-1153,-72.0625
+Punjab,Amritsar,9,4507,544,60.44444444444444
+Rajasthan,Jaipur,19,10076,-753,-39.63157894736842
+Rajasthan,Udaipur,13,11073,2010,154.6153846153846
